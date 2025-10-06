@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Galeri | Situs Contoh</title>
+  <style>
+    body{margin:0;font-family:system-ui,Roboto;background:#0f172a;color:#e5e7eb}
+    header,main{max-width:1000px;margin:auto;padding:16px}
+    nav a{display:inline-block;margin:6px 8px;padding:8px 12px;border:1px solid #263243;border-radius:10px;background:#1f2937;text-decoration:none;color:#e5e7eb}
+    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;margin-top:10px}
+    .card{background:#111827;border:1px solid #1f2937;border-radius:14px;overflow:hidden}
+    .card img{width:100%;height:150px;object-fit:cover;display:block}
+    .card p{margin:0;padding:10px 12px;color:#cbd5e1}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Galeri</h1>
+    <nav>
+      <a href="index.html">Beranda</a>
+      <a href="profil.html">Profil</a>
+      <a href="berita.html">Berita</a>
+      <a href="kontak.html">Kontak</a>
+    </nav>
+  </header>
+  <main>
+    <section class="grid">
+      <figure class="card">
+        <img src="https://picsum.photos/600/400?random=1" alt="Gambar acak 1">
+        <p>Gambar contoh 1</p>
+      </figure>
+      <figure class="card">
+        <img src="https://picsum.photos/600/400?random=2" alt="Gambar acak 2">
+        <p>Gambar contoh 2</p>
+      </figure>
+      <figure class="card">
+        <img src="https://picsum.photos/600/400?random=3" alt="Gambar acak 3">
+        <p>Gambar contoh 3</p>
+      </figure>
+      <figure class="card">
+        <img src="https://picsum.photos/600/400?random=4" alt="Gambar acak 4">
+        <p>Gambar contoh 4</p>
+      </figure>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kontak | Situs Contoh</title>
+  <style>
+    body{margin:0;font-family:system-ui,Roboto;background:#0f172a;color:#e5e7eb}
+    header,main{max-width:720px;margin:auto;padding:16px}
+    nav a{display:inline-block;margin:6px 8px;padding:8px 12px;border:1px solid #263243;border-radius:10px;background:#1f2937;text-decoration:none;color:#e5e7eb}
+    form{background:#111827;border:1px solid #1f2937;border-radius:16px;padding:18px}
+    label{display:block;margin:10px 0 6px}
+    input,textarea{width:100%;padding:10px;border-radius:10px;border:1px solid #263243;background:#0f172a;color:#e5e7eb}
+    button{margin-top:12px;padding:10px 14px;border-radius:12px;border:1px solid #263243;background:#1f2937;color:#e5e7eb;cursor:pointer}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Kontak</h1>
+    <nav>
+      <a href="index.html">Beranda</a>
+      <a href="profil.html">Profil</a>
+      <a href="berita.html">Berita</a>
+      <a href="galeri.html">Galeri</a>
+    </nav>
+  </header>
+  <main>
+    <form onsubmit="event.preventDefault(); alert('Terima kasih! Ini hanya demo.');">
+      <label for="nama">Nama</label>
+      <input id="nama" name="nama" required />
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" required />
+      <label for="pesan">Pesan</label>
+      <textarea id="pesan" name="pesan" rows="5" required></textarea>
+      <button type="submit">Kirim</button>
+    </form>
+  </main>
+</body>
+</html>
